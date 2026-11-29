@@ -2,7 +2,7 @@
 # Project: ApexCraft
 # Description:
 # The highest point of creativity and engineering,
-# dedicated to building impact
+# dedicated to building impactful
 # ==========================================
 
 
