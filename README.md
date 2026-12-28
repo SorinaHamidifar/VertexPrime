@@ -12,7 +12,7 @@ Main entry point for ApexCraft.
 """
 
 from core.creativity import CreativeEngine
-from core.engineering import EngineeringCore
+from core.engineering import 
 from core.impact import ImpactEngine
 
 
